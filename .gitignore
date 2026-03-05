@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.pyo
+.agent/
+.gemini/
+test_output.txt
